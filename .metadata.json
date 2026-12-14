@@ -29,188 +29,189 @@
       }
     },
     "grilling": {
-      "source": "github.com/mattpocock/skills/skills/productivity/grilling",
+      "source": "https://github.com/mattpocock/skills.git/skills/productivity/grilling",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:22.145542+07:00",
+      "installed_at": "2026-12-14T17:40:35.168984+07:00",
       "repo_url": "https://github.com/mattpocock/skills.git",
       "subdir": "skills/productivity/grilling",
-      "version": "9169c92",
-      "tree_hash": "cc8ff87b358cf0330007c7538574bc274154869a",
-      "commit": "9169c92c5e536f285f006f878095963b4afc675e",
+      "version": "dc4eb4d",
+      "tree_hash": "0c1baffd5df8c711b6cb2c68948d671fbfa745fb",
+      "commit": "dc4eb4d7e5e8c7a6720fb10d7823984ad11b49bf",
       "file_hashes": {
-        "SKILL.md": "sha256:14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd",
+        "SKILL.md": "sha256:f0596f6b01bf15857a2f237f1243cb70e38663d6bf44f13955c83fb0263ca5bb",
         "agents/openai.yaml": "sha256:1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b"
       }
     },
     "openspec": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.294753+07:00",
+      "installed_at": "2026-12-14T17:40:40.421105+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec",
-      "version": "1cd87c4",
-      "tree_hash": "6d9d595da82e527b4092a6b60725777b55979d6c",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "e26caba2ff68d750aba21dfdc33076518d51255d",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:1a4ca74d2376103246dfedab0cfa0d852a59d1a9a62d8964c75a59301fbbc4ac",
-        "references/answers.md": "sha256:174dda7f6d39aba332e5bc3ef2b8b9ca6a6410f85890588d75e634d07bf99c28",
+        "SKILL.md": "sha256:3efb997a866ba916c340a5e2f24ed7b9d0576460e13658849c8cb05d51ca6885",
+        "references/answers.md": "sha256:859b359660cfad7f8fe3a365ee382428f4ee11e64ad4f65aa3ea891f91962de2",
+        "references/project-config.md": "sha256:e34469441c3b325a5d62378502a15970ff702e09c013427032a152fa8a76e3e9",
         "references/where-things-stand.md": "sha256:7abd5d2b62a3818a7a8e920d2207e609150564b7fd9c26043e922463380f8371"
       }
     },
     "openspec-apply-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-apply-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-apply-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.38124+07:00",
+      "installed_at": "2026-12-14T17:40:41.177125+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-apply-change",
-      "version": "1cd87c4",
-      "tree_hash": "7f066f7643b93178699f12c54cc39a383c7f6636",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "a6d101c33afebfe583f2382acb0d992676e0c7f7",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:02e0e203f76635d6bd382b6500908ab5ab319eac08dd55c1b5892c58278be5f8"
+        "SKILL.md": "sha256:db257a5123c9552bbc37da1c16bbfd388111d3e11c967d7b734aa05216e08e64"
       }
     },
     "openspec-archive-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-archive-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-archive-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.452652+07:00",
+      "installed_at": "2026-12-14T17:40:40.51936+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-archive-change",
-      "version": "1cd87c4",
-      "tree_hash": "2fabf307bf036912858353e187a37e8582f82a41",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "9c820e6e8301620560e480b69289b20a9c94f93d",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:53731ec8352481a6a5173d5fb5d65f11eaf21185a65db69eed01ab095881ed55"
+        "SKILL.md": "sha256:f640747037f784e5efea61d85e6110339035480944513b50ff92301eb97e08c0"
       }
     },
     "openspec-bulk-archive-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-bulk-archive-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-bulk-archive-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.532762+07:00",
+      "installed_at": "2026-12-14T17:40:40.627457+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-bulk-archive-change",
-      "version": "1cd87c4",
-      "tree_hash": "589f6007fec4ee24eb532646862062592265adf3",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "ed5106492e6943a4f2595561ded9f2c67d3732cc",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:183a7f53fbe66473e9baa080d64dd5e202603fb02bd059ce937717b90760d190"
+        "SKILL.md": "sha256:3c0f601b335dca8fbe2be006708d2cb5a884706a3f3f92d59b7f747c7f4dda70"
       }
     },
     "openspec-continue-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-continue-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-continue-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.588239+07:00",
+      "installed_at": "2026-12-14T17:40:40.712025+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-continue-change",
-      "version": "1cd87c4",
-      "tree_hash": "a2bda30e14b7a19ed8996c25a9f521090480d8ed",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "95ed59fb56947ac92bbd6bd9d5f9f9a82441a1c7",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:37c2931820d58a4ba31bde72418dea16d20520e04b0f03f28ac1d1dcb7e4ed4a"
+        "SKILL.md": "sha256:fefdb1d0bf284b22dc7dac270a110b083a905d49d0a9b4e998620c65ced98710"
       }
     },
     "openspec-explore": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-explore",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-explore",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.664785+07:00",
+      "installed_at": "2026-12-14T17:40:40.820257+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-explore",
-      "version": "1cd87c4",
-      "tree_hash": "5137b688da7a17802b03f089b9527c9b25e68831",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "a122e25677ac7acd31ea5c973d5c9b5f96db6c36",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:e373678f5849044063865dce01d18986cf8bbe876e38bdef84d25bd65c3b5d4a"
+        "SKILL.md": "sha256:a112b3b8739af80a36c27b678f0d0ebfaa9e55794729b663d7ba5b8c5a59d211"
       }
     },
     "openspec-ff-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-ff-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-ff-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.723945+07:00",
+      "installed_at": "2026-12-14T17:40:41.265628+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-ff-change",
-      "version": "1cd87c4",
-      "tree_hash": "007441f5ab209c9153841c1ab7117248ff3b51e0",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "2968d97d5b677b632a095543a2319f3b0c707d70",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:6f86590297bf9cb7cc818f3b1dd359ae0a066fb176b97b4c1c1fbc4fedb9c9fe"
+        "SKILL.md": "sha256:529ca0f084e7081d63f37d1f7f350267e459c0fd2f0aeddba552f153d918268d"
       }
     },
     "openspec-new-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-new-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-new-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.775143+07:00",
+      "installed_at": "2026-12-14T17:40:40.898675+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-new-change",
-      "version": "1cd87c4",
-      "tree_hash": "cf5b624d9f13f181ee05754cf18442a3f899666b",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "625605f77db34602f631dbb80feb4d06cf53df40",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:a408f903c67c7c8ec28dcfaa965fc0ce81d4a281857b65d58ee339b0cd29504b"
+        "SKILL.md": "sha256:914c8202a299e391b8b29f8e9a9c025e0e8cc9b50f152b8a25a53576ec26202e"
       }
     },
     "openspec-onboard": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-onboard",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-onboard",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.843712+07:00",
+      "installed_at": "2026-12-14T17:40:40.995168+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-onboard",
-      "version": "1cd87c4",
-      "tree_hash": "ede556796d26387f1f0d4db89b9cfddc9b812f59",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "dd356e9054f21e6b694591822172b92d2928b401",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:5038822201f8f3cc77b2c84ce8c994750a71137b4fa4cb3f1d6376cfc6f99d2d"
+        "SKILL.md": "sha256:f72abc4d4b5ea2ed4f278e2e11389318798843eee59ad4c1471ace008a286f38"
       }
     },
     "openspec-propose": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-propose",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-propose",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.912132+07:00",
+      "installed_at": "2026-12-14T17:40:41.359631+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-propose",
-      "version": "1cd87c4",
-      "tree_hash": "1e4dd06920b53bc2dc472c7f4e1bc35faf0f24db",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "fb31ea4a9f7696cf9bb74d029e8249fabb8a9424",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:87666f864531a9d4d4bbc8c9aebb76e0f474176c8f5ddacd47ece5ac1137db3b"
+        "SKILL.md": "sha256:b293df391b46cc3f8e2de010d87ba6798e6a63bef90436daf6d4469f7b7e9992"
       }
     },
     "openspec-sync-specs": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-sync-specs",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-sync-specs",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:40.978251+07:00",
+      "installed_at": "2026-12-14T17:40:41.089435+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-sync-specs",
-      "version": "1cd87c4",
-      "tree_hash": "ab06cff36070bf203933e3096c355f53231401b6",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "a1fee0ebcb41b64780fd7279eb71ae935bba8d12",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:e3dceca6227f6b9f014c6f367ecc2cf6df3a8d85ac3e031b49de06878d88b224"
+        "SKILL.md": "sha256:282d66a928e6548bb70436e3dee129410a4b4a676a614934da84bda1a054a7e4"
       }
     },
     "openspec-update-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-update-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-update-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:41.042346+07:00",
+      "installed_at": "2026-12-14T17:40:41.444077+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-update-change",
-      "version": "1cd87c4",
-      "tree_hash": "52893a59c8e7d457a8339d88d66ee42452ce1e94",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "97f98e4e90bcdb707a73e265531bb141a8bdd726",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:80c7e03c79c206ebf3d8190793226b3bdfe035a7ca15014acfed0d9d4e702c60"
+        "SKILL.md": "sha256:1351cbf78f8662eeab888848a0f210ebddcb0bb3bbf7a94a978b4f93bff9fa6a"
       }
     },
     "openspec-verify-change": {
-      "source": "github.com/Fission-AI/OpenSpec/skills/openspec-verify-change",
+      "source": "https://github.com/Fission-AI/OpenSpec.git/skills/openspec-verify-change",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:41.119747+07:00",
+      "installed_at": "2026-12-14T17:40:41.545167+07:00",
       "repo_url": "https://github.com/Fission-AI/OpenSpec.git",
       "subdir": "skills/openspec-verify-change",
-      "version": "1cd87c4",
-      "tree_hash": "886109550c8cf2dbaf1edc147deba9c2061ee8c2",
-      "commit": "1cd87c4e811dbfe6f3bd380fe111aafa2fee017e",
+      "version": "57be589",
+      "tree_hash": "8d636ba82fecda0c1c9a29c9bc398d2a5d55ff70",
+      "commit": "57be58912f2583fdfde82b32dd79ab3e7ad840b8",
       "file_hashes": {
-        "SKILL.md": "sha256:e92b816d2554e29140d167dd5ffc3f7c3c50d0fcc3743e58d4e6e65c4c00a678"
+        "SKILL.md": "sha256:dcb3bf9c19835f269e3df8009dc7c57baa9a5652cea5edef4a65c4b2814f086c"
       }
     }
   },
