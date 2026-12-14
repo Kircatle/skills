@@ -1,0 +1,4 @@
+.DS_Store
+/.skillignore.local
+.env
+.env.local
