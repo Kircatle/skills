@@ -4,14 +4,14 @@
     "find-skills": {
       "source": "github.com/vercel-labs/skills/skills/find-skills",
       "type": "github-subdir",
-      "installed_at": "2026-12-14T17:26:02.29224+07:00",
+      "installed_at": "2026-12-17T16:29:07.903332+03:00",
       "repo_url": "https://github.com/vercel-labs/skills.git",
       "subdir": "skills/find-skills",
-      "version": "5a66678",
-      "tree_hash": "76a98a285cb0434f3d39e1a873823556330e398b",
-      "commit": "5a6667828c196eb777dd1dc55189464b6f08a333",
+      "version": "97dc068",
+      "tree_hash": "58cfe75d8ea41708ad2d4b8e8985e1c6358b3c68",
+      "commit": "97dc068369c333513f644050f39315cb745d73d4",
       "file_hashes": {
-        "SKILL.md": "sha256:c00eeea0e13e74fe4a9d84ba0a8542205a1b736d65f13134fe1a6647eb14976f"
+        "SKILL.md": "sha256:602c4d6e1598330ed4bb24324d9b3cbadc022bbf4accdb24bd3f6cfcc5d59bf0"
       }
     },
     "grill-me": {
